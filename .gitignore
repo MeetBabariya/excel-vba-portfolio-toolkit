@@ -1,0 +1,6 @@
+# Excel temp / lock files
+~$*.xls*
+*.tmp
+
+# OS
+.DS_Store
